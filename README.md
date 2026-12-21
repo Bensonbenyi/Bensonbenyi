@@ -48,7 +48,7 @@ Contributed fixes across agent tools, model-provider integrations, RAG retrieval
 | [#7049](https://github.com/Mintplex-Labs/anything-llm/pull/7049) | Resolved pending clarification requests immediately when an agent session is aborted. |
 | [#6934](https://github.com/Mintplex-Labs/anything-llm/pull/6934) | Prevented infinite recursion when the agent file tool copies a directory into one of its own subdirectories. |
 
-### [Orca](https://github.com/stablyai/orca)
+### [Orca](https://github.com/stablyai/orca) &nbsp; ![Stars](https://img.shields.io/github/stars/stablyai/orca?style=social&label=%E2%AD%90%20Stars)
 
 | PR | Selected contribution |
 | --- | --- |
